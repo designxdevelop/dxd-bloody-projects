@@ -1,0 +1,96 @@
+name: Submit a project
+description: Suggest a real project built with Blood for the index.
+title: "[Project]: "
+labels:
+  - submission
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a project. We review every entry by hand. Please share a real, public project built with Blood.
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+      placeholder: Drop Ledger
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Maker or team
+      placeholder: Your name or studio
+    validations:
+      required: true
+  - type: input
+    id: tagline
+    attributes:
+      label: Tagline
+      description: One line describing what the project does (under 90 characters).
+      placeholder: A tiny ledger written in Blood.
+    validations:
+      required: true
+  - type: input
+    id: source-url
+    attributes:
+      label: Source URL
+      description: A public repository or source archive.
+      placeholder: https://github.com/you/project
+    validations:
+      required: true
+  - type: input
+    id: live-url
+    attributes:
+      label: Live URL
+      description: Optional demo or product page.
+      placeholder: https://your-project.dev
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: Explain what it does and which Blood features it uses.
+      placeholder: What it does and which Blood features it uses.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Web
+        - Desktop
+        - Cross-platform
+        - CLI / TUI
+        - Testing
+        - Systems
+        - Language
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Up to five comma-separated tags.
+      placeholder: WASM, CLI, graphics
+  - type: checkboxes
+    id: blood-features
+    attributes:
+      label: Blood features used
+      description: Pick up to four.
+      options:
+        - WebAssembly
+        - Native UI
+        - Verification
+        - Property tests
+        - Concurrency
+        - Metaprogramming
+        - Zero unsafe
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The project is real and built with Blood.
+          required: true
+        - label: The source is public, or I have permission to share it with the index.
+          required: true
