@@ -41,7 +41,7 @@ A second pass on the de-slopped screenshots called the concept much better. Rema
 - **Real submission path.** The modal validates fields, offers Copy Markdown, and opens a pre-filled GitHub issue in the public `designxdevelop/dxd-bloody-projects` repository. The blank issue form lives in `.github/ISSUE_TEMPLATE/submit-project.yml`. Email fallback: `hello@designxdevelop.com`.
 - **Accurate taxonomy.** Beat Machine is labeled `Cross-platform` rather than `Desktop`, matching its Web/macOS/Linux targets. `Cohort tabs` are `Built by DXD` and `Official demos`.
 - **Accessibility and motion.** Semantic landmarks, skip link, labelled dialog, focus trap and restore, `/` search shortcut, `Esc` closes popovers/modal/search, arrow-key tabs, visible focus rings, and reduced-motion handling.
-- **Deployment.** Static Vite build served by the Cloudflare Worker `bloody-projects` on the custom domain `bloody.designxdevelop.com`, with `workers_dev` and preview URLs disabled.
+- **Deployment.** A Cloudflare Worker served the static Vite build until the showcase was retired on December 29, 2026.
 
 ## QA performed
 
@@ -49,4 +49,4 @@ A second pass on the de-slopped screenshots called the concept much better. Rema
 - Desktop browser checks at 1440×1000: home, Show demo code overlay (7/7 snippets), search, empty state and reset, cohort/category filters, Beat Machine detail, Design X Develop maker profile, 404 route, `/` shortcut, `Esc` clearing search, modal validation and pre-filled issue URL, modal `Esc` close and body scroll restore; no horizontal overflow or console errors.
 - Mobile browser checks at 390×844: home, filter grid, mobile menu, Show demo code, Beat Machine detail actions under the plate, and the full-width submit modal; no horizontal overflow or console errors.
 - Open Graph card rendered at 1200×630 and inspected; code ligatures disabled there too.
-- Live checks against `https://bloody.designxdevelop.com/`: HTML, OG image, fonts, CSS/JS assets, licenses and `_headers` cache settings.
+- The original deployment checks covered HTML, OG image, fonts, CSS/JS assets, licenses and `_headers` cache settings.

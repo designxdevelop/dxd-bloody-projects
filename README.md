@@ -1,12 +1,10 @@
 # Blood(y)Projects
 
-**Real projects, built with Blood.**
+**Retired December 29, 2026.** The hosted showcase is closed and submissions have ended. You can still run the index locally.
 
-Live at **<https://bloody.designxdevelop.com/>**
+Blood(y)Projects showcased five [Blood](https://blood-lang.org) projects from [Design X Develop](https://designxdevelop.com) and seven official demos from blood-lang.org.
 
-An independent, curated index of real projects built with [Blood](https://blood-lang.org): five builds from [Design X Develop](https://designxdevelop.com) and seven official demos from blood-lang.org.
-
-It is not affiliated with anomalyco or the Blood maintainers.
+Design X Develop curated the index independently of anomalyco and the Blood maintainers.
 
 ## Run it
 
@@ -29,7 +27,7 @@ bun run check    # typecheck + test + build
 - **Project detail pages** — overview, copyable Blood snippet, gallery, build notes, maker card, spec table, feature/tag chips, outbound demo/source links and related projects.
 - **Maker profiles** — one page per maker (`designxdevelop`, `blood`), reachable from any card's maker chip.
 - **Search and filters** — live search across titles, makers, tags, features and specs; cohort tabs; category, feature and sort popovers; removable active chips; reset; empty state.
-- **Submit a project** — a focus-trapped modal that validates fields and opens a pre-filled GitHub issue in [designxdevelop/dxd-bloody-projects](https://github.com/designxdevelop/dxd-bloody-projects), with a Copy Markdown fallback. Blank submissions use `.github/ISSUE_TEMPLATE/submit-project.yml`; email is `hello@designxdevelop.com`.
+- **Submit a project** — the original submission form and Markdown export are preserved for local reference.
 - **Keyboard and motion** — `/` focuses search, `Esc` closes popovers/modal/search, the modal traps focus and restores it on close, tabs use arrow keys, and all motion respects `prefers-reduced-motion`.
 
 ## Routes
@@ -63,15 +61,6 @@ Legacy `#/makers` and `#/saved` hashes fall back to the feed. Missing projects o
 | Race OK | Official Blood demo | <https://blood-lang.org/#concurrency> |
 
 Project facts were written from the local `dxd-percent-blood`, `dxd-crimson`, `magic-shell`, `theranos` and `dxd-fyi` repositories and from blood-lang.org. Images in `public/img` belong to their makers. Blood is early pre-alpha; cryptography and TLS are unaudited.
-
-## Deploy
-
-Production runs at **<https://bloody.designxdevelop.com/>** as the Cloudflare Worker `bloody-projects` with static assets from `dist/`. `wrangler.jsonc` pins the custom domain `bloody.designxdevelop.com`, turns off `workers_dev` and preview URLs, and uses SPA fallback for unknown paths. `public/_headers` sets long-lived caching for hashed assets and fonts.
-
-```sh
-bun run check
-npx wrangler deploy
-```
 
 ## Credits
 
